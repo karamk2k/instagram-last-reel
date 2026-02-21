@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "IG Last Reel",
+  "version": "1.0.0",
+  "description": "Save last Reel you watched per username and show a button on profile.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.instagram.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["browser-polyfill.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
